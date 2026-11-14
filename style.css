@@ -141,10 +141,8 @@ p{color:var(--ink-soft);margin:0 0 1em;}
 .nav-item:hover .caret{transform:rotate(180deg);}
 
 /* coming soon gets its own colour, both in the bar and the dropdown */
-.nav-trigger-soon{color:var(--soon);}
-.nav-item-soon:hover .nav-trigger-soon, .nav-trigger-soon.active{color:#fff;background:var(--soon-dk);}
-.mega-soon a em{background:var(--soon);color:#fff;}
-.mega-soon a:hover{color:var(--soon-dk);}
+.mega-soon a em{background:var(--sprout);color:var(--forest-dk);}
+.mega-soon a:hover{color:var(--forest);}
 
 .mega{
   position:absolute;top:100%;left:0;
@@ -504,11 +502,13 @@ p{color:var(--ink-soft);margin:0 0 1em;}
 
 .topbar{background:var(--logo-green);color:#fff;}
 .tb-item{display:inline-flex;align-items:center;gap:8px;}
-.tb-item .ico{width:16px;height:16px;color:var(--sprout);}
+.tb-item .ico{width:16px;height:16px;color:#fff;}
 
 .nav-row{background:var(--navbar) url("assets/nav-texture.png");}
 .nav-ico{width:24px;height:24px;flex-shrink:0;color:#fff;}
-.main-nav > a:hover .nav-ico,.main-nav > a.active .nav-ico{color:var(--sprout);}
+.main-nav > a:hover .nav-ico,.main-nav > a.active .nav-ico,
+.nav-trigger:hover .nav-ico,.nav-item:hover > .nav-trigger .nav-ico,.nav-trigger.active .nav-ico{color:var(--sprout);}
+.nav-trigger .nav-ico{transition:color .18s ease;}
 
 .green-band{background:var(--logo-green);color:#fff;padding:44px 0;}
 .green-band-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:0 28px;}
@@ -566,3 +566,8 @@ p{color:var(--ink-soft);margin:0 0 1em;}
 .footer-inner{border-bottom:1px solid rgba(251,249,243,.12);}
 .footer-bottom{background:none;padding:22px 28px;}
 .footer-bottom p{color:rgba(251,249,243,.45);}
+
+/* padlock overlay on the cutlery card (matches the one in the plates photo) */
+.soon-lock{position:absolute;z-index:2;left:50%;top:52%;width:27%;height:auto;transform:translate(-50%,-50%);pointer-events:none;}
+/* Coming Soon chip: same bold Poppins as the nav */
+.cat-photo-soon-chip{font-family:var(--font-display);font-weight:700;font-size:.85rem;letter-spacing:.06em;padding:8px 18px;}
