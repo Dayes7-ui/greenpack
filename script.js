@@ -75,3 +75,14 @@ if (notifyForm) {
 document.querySelectorAll('#year').forEach(el => {
   el.textContent = new Date().getFullYear();
 });
+
+// Pin only the nav bar: let the top bar and logo row scroll off the screen
+(function(){
+  var header = document.querySelector('.site-header');
+  var nav = header && header.querySelector('.nav-row');
+  if(!nav) return;
+  function pin(){ header.style.top = -nav.offsetTop + 'px'; }
+  window.addEventListener('resize', pin);
+  window.addEventListener('load', pin);
+  pin();
+})();
